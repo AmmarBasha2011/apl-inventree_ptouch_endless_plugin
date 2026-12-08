@@ -1,0 +1,20 @@
+{
+  "name": "inventree_ptouch_endless_plugin",
+  "package": "inventree-ptouch-endless-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة inventree_ptouch_endless_plugin — مكتبة inventree_ptouch_endless للغة APL للغة APL",
+  "description": "مكتبة inventree_ptouch_endless للغة APL. كلمات عربية للغة APL تلف حزمة inventree_ptouch_endless.",
+  "entry": "inventree_ptouch_endless_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "inventree-ptouch-endless-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "inventree_ptouch_endless_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-inventree_ptouch_endless_plugin"
+}
